@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<meta charset = "UTF-8">
+<title> triangle </title>
+    </head>
+<body>
+    <table border = "3"> 
+
+        <tr> 
+            <th> s.no. </th>
+            <th> name  </th>
+            <th> gender </th>
+            <th> age </th>
+        </tr>
+
+        <tr> 
+            <td> 1 </td>
+            <td> shravanya </td>
+            <td> female </td>
+        </tr>
+
+        <tr>
+            <td> 2 </td>
+            <td> shruti </td>
+            <td> female </td>
+        </tr>
+
+        <tr> 
+            <td> 3 </td>
+            <td> sonali </td>
+            <td> female </td>
+        </tr>
+    
+</body>
+    
+</html>
