@@ -17,6 +17,10 @@ app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173', creden
 app.use(helmet());
 app.use(morgan('dev'));
 
+app.get('/', (req, res) => {
+  res.send('Indian Art Gallery Backend is running!');
+});
+
 // Health Check Route
 app.get('/api/health', (req, res) => {
   res.json({ status: 'OK', message: 'Indian Art Gallery API is running' });
