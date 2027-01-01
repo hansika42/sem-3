@@ -29,6 +29,10 @@ app.get('/api/health', (req, res) => {
 // Routes
 app.use('/api/auth', require('./routes/authRoutes'));
 
+app.use('/api/art', require('./routes/artRoutes'));
+app.use('/api/artworks', require('./routes/artworkRoutes'));
+app.use('/api/references', require('./routes/referenceRoutes'));
+
 // Error Handling
 app.use(notFound);
 app.use(errorHandler);
